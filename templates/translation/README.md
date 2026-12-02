@@ -1,6 +1,6 @@
 # Translate WAKE UP / Перевести WAKE UP
 
-**Current status, 2026-11-01:** the [English edition](../../game/en/README.md) has a complete draft aligned with current Russian effects and physical numbers. Independent language review remains pending. This folder is a blank template for further languages.
+**Translation status.** the [English edition](../../game/en/README.md) has a complete draft aligned with current Russian effects and physical numbers. Independent language review remains pending. This folder is a blank template for further languages. Take titles and effects from the current card catalogs. Dated comments in worksheet rows record earlier translation decisions and may describe an older effect.
 
 Events are numbered EV-001–EV-331, one physical card per row. EV-001–EV-030 are 30 Coffee copies; the other 299 ordinary events are followed by WAKE UP and the custom blank. There are 301 distinct nonblank event types. Statuses remain ST-001–ST-034.
 
