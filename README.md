@@ -1,6 +1,6 @@
 # WAKE UP
 
-**Сейчас:** финальная шлифовка, иллюстрации и подготовка домашнего прототипа. Далее — физический бета-тест, доработка и релиз версии 1. PR №39 с единым стилем эффектов объединён. [Текущее состояние](design/project-state.md) · [Оставшиеся задачи](design/open-questions.md).
+> **Продолжаете в новом чате?** Откройте [памятку Димы и Лиса](START_HERE.ru.md). В ней есть готовое первое сообщение. Точка продолжения и ближайшая проверка макета — в разделе [«Где мы остановились»](design/project-state.md).
 
 **A satirical card game about money, status and the choices we make.**  
 **Сатирическая карточная игра о деньгах, статусе и наших жизненных выборах.**
@@ -18,11 +18,9 @@ Earn BABLOS, change your social status and navigate absurd events. Play for fun,
 | English | [English edition](game/en/README.md) | [Print pack status](print-and-play/en/README.md) |
 | Other languages / Другие языки | [Translation guide / Как перевести](templates/translation/README.md) | [Rules background / Фон правил](templates/rules/README.md) · [Blank cards / Пустые карты](templates/cards/README.md) |
 
-**Current edition:** 331 event cards including the blank; 34 statuses, 300 banknotes and one coin — 666 components. Events are numbered EV-001–EV-331; EV-001–EV-030 are the 30 Coffee copies, EV-330 is WAKE UP and EV-331 is blank. The full English card translation is drafted. Card artwork, independent English review, further localisations, print packs and physical beta testing remain unfinished.
+**Current edition / Текущая редакция.** 331 событие, 34 статуса, 300 банкнот и одна монета — **666 компонентов**. Среди событий 30 экземпляров «Кофе», EV-330 WAKE UP и пустая карта EV-331. Утверждены двуязычные названия всех заполненных карт. Впереди оформление, независимая английская вычитка и тест за столом. [Опись](game/deck.md) · [открытые задачи](design/open-questions.md).
 
-**Состав на 19 октября 2026:** 301 заполненный вид событий; 30 экземпляров «Кофе» дают 330 заполненных карт + пустую = **331 событие**. Статусов **34**, банкнот **300**, монета **1**: всего **666 компонентов**. Физические события упорядочены от EV-001 до EV-331; [соответствие прежним номерам](game/event-numbering.md) сохранено. Количество карт не изменилось.
-
-**Продолжение в новом чате:** начните с [START_HERE.ru.md — памятки Димы и Лиса](START_HERE.ru.md). Здесь собраны действующие решения, отменённые варианты, важные сочетания карт и результаты первых модельных партий.
+All bilingual titles are approved. The English rules and effects are ready for independent review. Card art, the home print pack and physical beta testing are the next production stages.
 
 ## Иллюстрации событий и статусов
 

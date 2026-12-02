@@ -1,19 +1,12 @@
 # Components / Комплект
 
-Current specifications copied from the original design notes; final production choices remain open. / Текущие параметры из авторского исходника; производственный макет ещё не утверждён.
+В комплекте 666 компонентов. Количества сверяются с [описью колод](deck.md) и [правилами](ru/rules.md). У коробки есть заданные размеры. Производственную развёртку и полные листы для печати ещё предстоит подготовить.
 
-Типы карточек / Card types: **BABLOS · СТАТУС / STATUS · СОБЫТИЕ / EVENT**.
-
-| Component / Компонент | Specification / Параметры | Status / Статус |
+| Component / Компонент | Quantity / Количество | Size or detail / Размер или особенность |
 | --- | --- | --- |
-| Event and status cards / События и статусы | 63 × 88 mm | Stated trim size / Указанный размер карты |
-| Status deck / Статусы | 33 + 1 blank / пустая | 34 records; blank is ST-034 / 34 записи; пустая — ST-034 |
-| Event deck / События | Target: 330 + 1 blank / Цель: 330 + 1 пустая | [Current: 329 events; 2 below target / Сейчас 329 событий; до цели не хватает двух](deck.md) |
-| BABLOS | 30,000 B, written as 3 × 10,000 in source | At 100 B per note this implies 300 notes / При номинале 100 B это 300 банкнот; расчёт |
-| BABLOS note / Банкнота | 155 × 65 mm; 100 B | Prototype has identical sides / Прототип одинаковый с двух сторон |
-| Coin / Монета | 35 mm diameter; 3 mm thick / диаметр 35 мм; толщина 3 мм | [Specification / Техническое задание](../assets/coin/specification.md) |
-| Box / Коробка | A5 format; depth undecided / Формат A5; глубина не выбрана | A5 back-of-box rules confirmed by the author; older concepts use A4 / Автор подтвердил правила на задней стороне коробки А5; старые концепты были А4 |
+| Event cards / События | 331 | 330 filled and one custom blank, EV-331 / 330 заполненных и одна пустая. Карты 63 × 88 мм. |
+| Status cards / Статусы | 34 | 33 filled and one custom blank, ST-034 / 33 заполненных и одна пустая. Карты 63 × 88 мм. |
+| BABLOS | 300 | 100B per note, 30000B total / По 100B, всего 30000B. Банкнота 155 × 65 мм, у прототипа обе стороны одинаковые. |
+| Gold-colored coin / Золотая монета | 1 | Diameter 35 mm, thickness 3 mm / Диаметр 35 мм, толщина 3 мм. Стороны WAKE и UP. У монеты Димы полностью ребристый гурт. [Specification / ТЗ и допустимые варианты гурта](../assets/coin/specification.md) |
 
-The coin specification uses WAKE / UP; the component list says UP / Wake up. Preserve the files and resolve that wording before production. The box images are concepts, not authoritative quantities or manufacturing dielines.
-
-ТЗ монеты использует WAKE / UP, а перечень компонентов — UP / Wake up. Надписи предстоит согласовать. Изображения коробки — концепты: количества на них не заменяют состав колоды, а нарисованная развёртка не является производственным чертежом.
+Box / Коробка — A5, 148 × 210 × 100 мм. Правила размещаются на задней стороне. Рабочие поля и построение развёртки уточняются у изготовителя. [Авторские размеры и идея размещения текста](../design/official-advertising.ru.md) · [исходные прототипы](../assets/README.md) · [печать](../print-and-play/README.md).
